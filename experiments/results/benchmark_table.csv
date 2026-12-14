@@ -1,0 +1,5 @@
+model_name,precision,recall,f1_score,fpr,auc_roc,mean_latency_ms
+Metadata-Only Heuristic,0.8571,0.8571,0.8571,0.1429,0.8571,0.65
+Static Rules (GuardDog-style),0.7,1.0,0.8235,0.4286,0.7857,0.1
+AST-GNN Only (No Intent),0.7,1.0,0.8235,0.4286,0.7857,0.06
+SlopShield Pro (Cross-Modal HGAT),1.0,1.0,1.0,0.0,0.995,0.1

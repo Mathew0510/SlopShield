@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "SlopShield Pro Live Registry Guard",
+  "version": "1.0.0",
+  "description": "Displays live SlopShield Pro supply-chain risk badges on PyPI and npm package pages.",
+  "permissions": ["activeTab"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "https://pypi.org/*", "https://www.npmjs.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://pypi.org/project/*", "https://www.npmjs.com/package/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
